@@ -30,6 +30,36 @@ window.CATEGORIES = {
  */
 window.WORKS = [
   {
+    id: "kbo-race-kit",
+    icon: "📊",
+    title: "KBO 통산 기록 순위 그래프 영상 키트 (Claude Code 스킬)",
+    category: "app",
+    date: "2026-12-20",
+    summary: "/baseballrace 통산 홈런 한 줄이면 1982년부터 2026년까지 KBO 통산 기록 순위가 해마다 바뀌는 막대 그래프 영상(약 3분)과 썸네일, 제목·설명란까지 만들어 주는 스킬입니다.",
+    description:
+      "야구 유튜브 롱폼을 만들면서 「통산 탈삼진 TOP10」, 「통산 홈런 TOP10」을 같은 틀로 만들어 보고, 그 방식을 스킬 하나에 담았습니다. 같은 형식의 새 편을 약 10분이면 만듭니다(통산 홈런 편은 계획 확인 뒤 9분 30초).\n\n" +
+      "■ 하는 일 (중간에 묻지 않고 끝까지)\n" +
+      "· 집계: KBO 공식 기록에서 선수마다 해마다 쌓인 기록(홈런·안타·탈삼진·세이브 …)을 더해 1982년부터 순위를 계산\n" +
+      "· 화면: 상위 10명의 막대가 시즌마다 자리를 바꾸고, 오른쪽에 지금 TOP3 카드, 1위가 바뀌는 해에는 알림 띠가 뜸\n" +
+      "· 사진: 위키미디어 자유 이용 사진과 KBO 공식 사진을 받아 얼굴을 찾아 동그랗게 오리고, 옛 선수는 이미지 검색에서 골라 채움\n" +
+      "· 소리: 배경음악을 깔고, 해가 바뀔 때·TOP3가 바뀔 때·1위가 바뀔 때 효과음을 넣음\n" +
+      "· 썸네일: 레전드 세 명의 동작 사진을 오려 모으고 큰 글씨로 「○○ TOP10」\n" +
+      "· 마무리: 무음 구간·음량을 검사하고 제목 후보 3개와 설명란(출처 포함)을 정리\n\n" +
+      "■ 만든 방법\n" +
+      "Claude Code 스킬(SKILL.md)과 Python 스크립트로 구성했습니다. 화면은 Pillow로 1초에 60장씩 그려 ffmpeg로 묶고, 사진 속 사람과 얼굴은 macOS Vision으로 찾습니다.\n\n" +
+      "■ 다운로드해서 쓰려면\n" +
+      "· Mac, Claude Pro 이상 구독 (Claude Code), Python 3.9 이상\n" +
+      "· zip을 풀고 SETUP.md 순서대로 한 번만 설치하고 KBO 기록을 받으면, 그 폴더에서 claude 실행 후 /baseballrace 통산 안타 처럼 씁니다.\n" +
+      "· 선수 사진·구단 마크·KBO 기록 자료는 들어 있지 않습니다(직접 받는 도구가 들어 있음). 언론사·구단 사진과 구단 마크는 자유 이용 자료가 아니니 영상에 쓸 때는 직접 판단하세요.\n" +
+      "· 배경음악은 Kevin MacLeod 「Five Armies」(CC BY 4.0)라 설명란에 출처를 적어야 합니다.",
+    tags: ["Claude Code", "스킬", "유튜브", "데이터 시각화", "야구", "Python", "자동화"],
+    thumbnail: "images/kbo-race-shot.jpg",
+    files: [
+      { label: "KBO 순위 그래프 영상 키트 (Mac, zip)", path: "files/kbo-race-kit.zip" },
+    ],
+    links: [],
+  },
+  {
     id: "shorts-kit",
     icon: "🐶",
     title: "동물 쇼츠 자동 제작 키트 (Claude Code 스킬)",
