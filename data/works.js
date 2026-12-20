@@ -46,16 +46,16 @@ window.WORKS = [
       "· 썸네일: 레전드 세 명의 동작 사진을 오려 모으고 큰 글씨로 「○○ TOP10」\n" +
       "· 마무리: 무음 구간·음량을 검사하고 제목 후보 3개와 설명란(출처 포함)을 정리\n\n" +
       "■ 만든 방법\n" +
-      "Claude Code 스킬(SKILL.md)과 Python 스크립트로 구성했습니다. 화면은 Pillow로 1초에 60장씩 그려 ffmpeg로 묶고, 사진 속 사람과 얼굴은 macOS Vision으로 찾습니다.\n\n" +
+      "Claude Code 스킬(SKILL.md)과 Python 스크립트로 구성했습니다. 화면은 Pillow로 1초에 60장씩 그려 ffmpeg로 묶습니다. 사진 속 사람과 얼굴은 Mac에서는 macOS Vision으로, Windows에서는 rembg(사람 분리)와 OpenCV YuNet(얼굴 찾기)으로 찾습니다. 두 방식으로 같은 영상을 만들어 화면이 거의 같은 것을 확인했습니다.\n\n" +
       "■ 다운로드해서 쓰려면\n" +
-      "· Mac, Claude Pro 이상 구독 (Claude Code), Python 3.9 이상\n" +
-      "· zip을 풀고 SETUP.md 순서대로 한 번만 설치하고 KBO 기록을 받으면, 그 폴더에서 claude 실행 후 /baseballrace 통산 안타 처럼 씁니다.\n" +
+      "· Mac 또는 Windows 10·11, Claude Pro 이상 구독 (Claude Code), Python 3.10~3.12\n" +
+      "· zip을 풀고 SETUP.md 순서대로(Mac·Windows 따로 적혀 있음) 한 번만 설치하고 KBO 기록을 받으면, 그 폴더에서 claude 실행 후 /baseballrace 통산 안타 처럼 씁니다.\n" +
       "· 선수 사진·구단 마크·KBO 기록 자료는 들어 있지 않습니다(직접 받는 도구가 들어 있음). 언론사·구단 사진과 구단 마크는 자유 이용 자료가 아니니 영상에 쓸 때는 직접 판단하세요.\n" +
       "· 배경음악은 Kevin MacLeod 「Five Armies」(CC BY 4.0)라 설명란에 출처를 적어야 합니다.",
     tags: ["Claude Code", "스킬", "유튜브", "데이터 시각화", "야구", "Python", "자동화"],
     thumbnail: "images/kbo-race-shot.jpg",
     files: [
-      { label: "KBO 순위 그래프 영상 키트 (Mac, zip)", path: "files/kbo-race-kit.zip" },
+      { label: "KBO 순위 그래프 영상 키트 (Mac·Windows, zip)", path: "files/kbo-race-kit.zip" },
     ],
     links: [],
   },
